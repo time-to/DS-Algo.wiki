@@ -1,3 +1,8 @@
-1. Delete a node from Binary tree.
-2. Find the diameter of a Binary tree.
-3. Post order Traversal of Binary tree, non recursive solution
+* Binary tree implementation
+  * Pre-order both recursive and non recursive
+  * In-order both recursive and non recursive
+  * Post-order both recursive and non recursive
+  * Level order
+* Delete a node from Binary tree.
+* Find the diameter of a Binary tree.
+* Post order Traversal of Binary tree, non recursive solution
