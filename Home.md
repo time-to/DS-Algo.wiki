@@ -1,1 +1,1 @@
-Welcome to the DS-Algo wiki!
+# DS-Algo
