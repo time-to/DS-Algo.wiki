@@ -1,1 +1,1 @@
-Welcome to the DS-Algo wiki!
+* [List](https://github.com/time-to/DS-Algo/wiki/List)
